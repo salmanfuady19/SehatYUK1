@@ -1,0 +1,157 @@
+[
+  {
+    "id": "wp-gold-standard",
+    "nama": "Gold Isolate Whey Protein",
+    "kategori": "Whey Protein",
+    "harga": 459000,
+    "hargaCoret": 549000,
+    "rating": 4.8,
+    "terjual": 1240,
+    "takaran": "30g / sajian",
+    "isi": "900g (30 sajian)",
+    "gambar": "https://placehold.co/500x500/1F8A5F/F7FAF5?text=Gold+Whey&font=raleway",
+    "badge": "Terlaris",
+    "deskripsi": "Whey protein isolate rendah laktosa dengan 24g protein per sajian, cocok untuk pemulihan otot pasca latihan.",
+    "nutrisi": [
+      { "label": "Protein", "nilai": "24 g" },
+      { "label": "Karbohidrat", "nilai": "3 g" },
+      { "label": "Lemak", "nilai": "1.5 g" },
+      { "label": "BCAA", "nilai": "5.5 g" },
+      { "label": "Kalori", "nilai": "120 kkal" }
+    ]
+  },
+  {
+    "id": "vit-c-1000",
+    "nama": "Vitamin C 1000 Effervescent",
+    "kategori": "Vitamin",
+    "harga": 65000,
+    "hargaCoret": 78000,
+    "rating": 4.7,
+    "terjual": 3820,
+    "takaran": "1 tablet / hari",
+    "isi": "10 tablet effervescent",
+    "gambar": "https://placehold.co/500x500/F4A300/16302A?text=Vitamin+C&font=raleway",
+    "badge": "Promo",
+    "deskripsi": "Meningkatkan daya tahan tubuh dengan vitamin C dosis tinggi plus zinc, rasa jeruk segar tanpa gula tambahan.",
+    "nutrisi": [
+      { "label": "Vitamin C", "nilai": "1000 mg" },
+      { "label": "Zinc", "nilai": "10 mg" },
+      { "label": "Gula", "nilai": "0 g" },
+      { "label": "Kalori", "nilai": "8 kkal" }
+    ]
+  },
+  {
+    "id": "omega-3-fish-oil",
+    "nama": "Omega-3 Fish Oil 1000mg",
+    "kategori": "Suplemen",
+    "harga": 145000,
+    "hargaCoret": 165000,
+    "rating": 4.6,
+    "terjual": 980,
+    "takaran": "2 softgel / hari",
+    "isi": "60 softgel",
+    "gambar": "https://placehold.co/500x500/0E3D2D/F7FAF5?text=Omega-3&font=raleway",
+    "badge": "",
+    "deskripsi": "Mendukung kesehatan jantung dan otak dengan kandungan EPA dan DHA tinggi dari minyak ikan laut dalam.",
+    "nutrisi": [
+      { "label": "EPA", "nilai": "360 mg" },
+      { "label": "DHA", "nilai": "240 mg" },
+      { "label": "Vitamin E", "nilai": "5 mg" }
+    ]
+  },
+  {
+    "id": "mineral-multivit",
+    "nama": "Multivitamin & Mineral Lengkap",
+    "kategori": "Vitamin",
+    "harga": 98000,
+    "hargaCoret": 0,
+    "rating": 4.5,
+    "terjual": 1560,
+    "takaran": "1 kaplet / hari",
+    "isi": "30 kaplet",
+    "gambar": "https://placehold.co/500x500/1F8A5F/F7FAF5?text=Multivitamin&font=raleway",
+    "badge": "",
+    "deskripsi": "Kombinasi 12 vitamin dan 8 mineral esensial untuk menjaga stamina dan metabolisme harian.",
+    "nutrisi": [
+      { "label": "Vitamin B Kompleks", "nilai": "100% AKG" },
+      { "label": "Zat Besi", "nilai": "14 mg" },
+      { "label": "Magnesium", "nilai": "100 mg" }
+    ]
+  },
+  {
+    "id": "whey-plant-protein",
+    "nama": "Plant-Based Protein Cokelat",
+    "kategori": "Whey Protein",
+    "harga": 389000,
+    "hargaCoret": 429000,
+    "rating": 4.4,
+    "terjual": 610,
+    "takaran": "35g / sajian",
+    "isi": "700g (20 sajian)",
+    "gambar": "https://placehold.co/500x500/C4E86D/16302A?text=Plant+Protein&font=raleway",
+    "badge": "Baru",
+    "deskripsi": "Protein nabati dari kacang polong dan beras merah, cocok untuk vegan dan yang intoleran laktosa.",
+    "nutrisi": [
+      { "label": "Protein", "nilai": "21 g" },
+      { "label": "Serat", "nilai": "4 g" },
+      { "label": "Gula", "nilai": "2 g" },
+      { "label": "Kalori", "nilai": "140 kkal" }
+    ]
+  },
+  {
+    "id": "collagen-beauty",
+    "nama": "Collagen Beauty Drink",
+    "kategori": "Suplemen",
+    "harga": 175000,
+    "hargaCoret": 199000,
+    "rating": 4.7,
+    "terjual": 2210,
+    "takaran": "1 sachet / hari",
+    "isi": "14 sachet",
+    "gambar": "https://placehold.co/500x500/F4A300/16302A?text=Collagen&font=raleway",
+    "badge": "Promo",
+    "deskripsi": "Kolagen terhidrolisis dengan vitamin C dan E untuk mendukung elastisitas dan kelembapan kulit.",
+    "nutrisi": [
+      { "label": "Kolagen", "nilai": "5000 mg" },
+      { "label": "Vitamin C", "nilai": "50 mg" },
+      { "label": "Kalori", "nilai": "15 kkal" }
+    ]
+  },
+  {
+    "id": "herbal-imunmax",
+    "nama": "ImunMax Herbal Capsule",
+    "kategori": "Herbal",
+    "harga": 89000,
+    "hargaCoret": 0,
+    "rating": 4.3,
+    "terjual": 745,
+    "takaran": "2 kapsul / hari",
+    "isi": "30 kapsul",
+    "gambar": "https://placehold.co/500x500/0E3D2D/F7FAF5?text=ImunMax&font=raleway",
+    "badge": "",
+    "deskripsi": "Ramuan herbal dari echinacea, jahe merah, dan meniran untuk menjaga imunitas tubuh secara alami.",
+    "nutrisi": [
+      { "label": "Ekstrak Echinacea", "nilai": "200 mg" },
+      { "label": "Ekstrak Jahe Merah", "nilai": "150 mg" },
+      { "label": "Ekstrak Meniran", "nilai": "100 mg" }
+    ]
+  },
+  {
+    "id": "magnesium-sleep",
+    "nama": "Magnesium Glycinate Sleep",
+    "kategori": "Mineral",
+    "harga": 132000,
+    "hargaCoret": 152000,
+    "rating": 4.6,
+    "terjual": 890,
+    "takaran": "2 kapsul sebelum tidur",
+    "isi": "60 kapsul",
+    "gambar": "https://placehold.co/500x500/1F8A5F/F7FAF5?text=Magnesium&font=raleway",
+    "badge": "",
+    "deskripsi": "Magnesium glycinate yang mudah diserap tubuh untuk membantu relaksasi otot dan kualitas tidur.",
+    "nutrisi": [
+      { "label": "Magnesium", "nilai": "200 mg" },
+      { "label": "Glycine", "nilai": "150 mg" }
+    ]
+  }
+]

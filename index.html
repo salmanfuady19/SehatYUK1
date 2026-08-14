@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SehatYUK — Suplemen Kesehatan Terpercaya</title>
+  <meta name="description" content="SehatYUK menjual vitamin, whey protein, dan suplemen kesehatan pilihan dengan kualitas teruji.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- SehatYUK custom stylesheets (kept separate & modular) -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg navbar-sehat sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span class="pill-dot"></span>Sehat<mark style="background:transparent;color:var(--accent);padding:0">YUK</mark></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="produk.html">Produk</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="produk.html" aria-label="Keranjang belanja">
+              🛒 Keranjang<span id="cart-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <p class="eyebrow">Suplemen kesehatan terpercaya</p>
+          <h1>Jaga staminamu, <em>satu takaran</em> setiap hari.</h1>
+          <p class="lead">SehatYUK menghadirkan <strong>vitamin, whey protein, dan suplemen</strong> pilihan dengan bahan teruji lab, dikirim langsung ke rumahmu di seluruh Indonesia.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="produk.html" class="btn btn-sehat-accent">Belanja Sekarang</a>
+            <a href="tentang.html" class="btn btn-sehat-outline" style="border-color:#fff;color:#fff">Kenali Kami</a>
+          </div>
+          <div class="row g-3 mt-4">
+            <div class="col-4"><div class="badge-stat text-center"><div class="num">50rb+</div><small>Pelanggan puas</small></div></div>
+            <div class="col-4"><div class="badge-stat text-center"><div class="num">100%</div><small>BPOM terdaftar</small></div></div>
+            <div class="col-4"><div class="badge-stat text-center"><div class="num">4.8★</div><small>Rating rata-rata</small></div></div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img src="https://placehold.co/640x520/C4E86D/16302A?text=SehatYUK&font=raleway" class="img-fluid rounded-4 shadow" alt="Ilustrasi produk suplemen SehatYUK">
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="capsule-divider"></div>
+
+  <!-- ============ KENAPA SEHATYUK ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center container-narrow mb-5">
+        <p class="eyebrow">Kenapa SehatYUK</p>
+        <h2>Suplemen yang bisa kamu percaya</h2>
+        <p>Setiap produk melewati uji laboratorium independen sebelum sampai ke tanganmu.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="feature-card reveal">
+            <div class="icon-wrap">🧪</div>
+            <h3>Teruji Lab</h3>
+            <p>Setiap batch produk diuji kandungan dan kemurniannya oleh laboratorium pihak ketiga.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card reveal">
+            <div class="icon-wrap">🚚</div>
+            <h3>Pengiriman Cepat</h3>
+            <p>Dikirim dari gudang terdekat, sampai dalam <mark>1–2 hari kerja</mark> di kota besar.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card reveal">
+            <div class="icon-wrap">👩‍⚕️</div>
+            <h3>Konsultasi Gratis</h3>
+            <p>Tim nutrisionis kami siap membantu memilih suplemen sesuai kebutuhanmu.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUK FAVORIT ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-4 flex-wrap gap-2">
+        <div>
+          <p class="eyebrow">Pilihan terbaik</p>
+          <h2>Produk Favorit Bulan Ini</h2>
+        </div>
+        <a href="produk.html" class="btn btn-sehat-outline">Lihat Semua Produk →</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="product-card reveal">
+            <div class="product-img-wrap">
+              <span class="badge-product">Terlaris</span>
+              <img src="https://placehold.co/500x500/1F8A5F/F7FAF5?text=Gold+Whey&font=raleway" alt="Gold Isolate Whey Protein">
+            </div>
+            <div class="card-body">
+              <div class="kategori-tag">Whey Protein</div>
+              <h3 class="h6 mt-1 mb-2">Gold Isolate Whey Protein</h3>
+              <div class="spec-chip"><b>24g</b> protein</div>
+              <div class="mt-2 mb-3"><span class="harga">Rp459.000</span><span class="harga-coret">Rp549.000</span></div>
+              <button class="btn btn-sehat-primary w-100 btn-tambah-home" data-id="wp-gold-standard" data-nama="Gold Isolate Whey Protein" data-harga="459000">+ Keranjang</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="product-card reveal">
+            <div class="product-img-wrap">
+              <span class="badge-product">Promo</span>
+              <img src="https://placehold.co/500x500/F4A300/16302A?text=Vitamin+C&font=raleway" alt="Vitamin C 1000 Effervescent">
+            </div>
+            <div class="card-body">
+              <div class="kategori-tag">Vitamin</div>
+              <h3 class="h6 mt-1 mb-2">Vitamin C 1000 Effervescent</h3>
+              <div class="spec-chip"><b>1000mg</b> vit. C</div>
+              <div class="mt-2 mb-3"><span class="harga">Rp65.000</span><span class="harga-coret">Rp78.000</span></div>
+              <button class="btn btn-sehat-primary w-100 btn-tambah-home" data-id="vit-c-1000" data-nama="Vitamin C 1000 Effervescent" data-harga="65000">+ Keranjang</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="product-card reveal">
+            <div class="product-img-wrap">
+              <img src="https://placehold.co/500x500/0E3D2D/F7FAF5?text=Omega-3&font=raleway" alt="Omega-3 Fish Oil">
+            </div>
+            <div class="card-body">
+              <div class="kategori-tag">Suplemen</div>
+              <h3 class="h6 mt-1 mb-2">Omega-3 Fish Oil 1000mg</h3>
+              <div class="spec-chip"><b>360mg</b> EPA</div>
+              <div class="mt-2 mb-3"><span class="harga">Rp145.000</span></div>
+              <button class="btn btn-sehat-primary w-100 btn-tambah-home" data-id="omega-3-fish-oil" data-nama="Omega-3 Fish Oil 1000mg" data-harga="145000">+ Keranjang</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="product-card reveal">
+            <div class="product-img-wrap">
+              <span class="badge-product">Baru</span>
+              <img src="https://placehold.co/500x500/C4E86D/16302A?text=Plant+Protein&font=raleway" alt="Plant-Based Protein Cokelat">
+            </div>
+            <div class="card-body">
+              <div class="kategori-tag">Whey Protein</div>
+              <h3 class="h6 mt-1 mb-2">Plant-Based Protein Cokelat</h3>
+              <div class="spec-chip"><b>21g</b> protein</div>
+              <div class="mt-2 mb-3"><span class="harga">Rp389.000</span><span class="harga-coret">Rp429.000</span></div>
+              <button class="btn btn-sehat-primary w-100 btn-tambah-home" data-id="whey-plant-protein" data-nama="Plant-Based Protein Cokelat" data-harga="389000">+ Keranjang</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TABEL PERBANDINGAN ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center container-narrow mb-5">
+        <p class="eyebrow">Bingung pilih yang mana?</p>
+        <h2>Perbandingan Kategori Suplemen</h2>
+      </div>
+      <div class="table-responsive">
+        <table class="table table-sehat align-middle mb-0">
+          <thead>
+            <tr>
+              <th>Kategori</th>
+              <th>Manfaat Utama</th>
+              <th>Waktu Konsumsi Terbaik</th>
+              <th>Cocok Untuk</th>
+              <th class="text-end">Mulai Dari</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Whey Protein</strong></td>
+              <td>Pemulihan &amp; pertumbuhan otot</td>
+              <td>Setelah olahraga</td>
+              <td>Atlet, member gym</td>
+              <td class="text-end">Rp389.000</td>
+            </tr>
+            <tr>
+              <td><strong>Vitamin</strong></td>
+              <td>Daya tahan tubuh harian</td>
+              <td>Pagi hari setelah makan</td>
+              <td>Semua usia</td>
+              <td class="text-end">Rp65.000</td>
+            </tr>
+            <tr>
+              <td><strong>Mineral</strong></td>
+              <td>Fungsi otot &amp; kualitas tidur</td>
+              <td>Malam sebelum tidur</td>
+              <td>Pekerja dengan jam tidur tidak teratur</td>
+              <td class="text-end">Rp132.000</td>
+            </tr>
+            <tr>
+              <td><strong>Herbal</strong></td>
+              <td>Imunitas alami</td>
+              <td>Pagi &amp; malam</td>
+              <td>Yang mencari solusi berbahan alami</td>
+              <td class="text-end">Rp89.000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VIDEO & AUDIO ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <p class="eyebrow">Kenali proses kami</p>
+          <h2>Dari Lab ke Pintu Rumahmu</h2>
+          <p>Tonton bagaimana setiap produk SehatYUK diproduksi dan diperiksa mutunya sebelum dikemas.</p>
+          <ul>
+            <li>Bahan baku diseleksi dari pemasok tersertifikasi.</li>
+            <li>Uji kandungan di laboratorium independen.</li>
+            <li>Pengemasan higienis dengan segel keamanan.</li>
+          </ul>
+          <div class="media-frame mt-3">
+            <video controls poster="https://placehold.co/640x360/16302A/F7FAF5?text=Video+Profil+SehatYUK" style="width:100%">
+              <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+              Browser kamu tidak mendukung elemen video.
+            </video>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <p class="eyebrow">Dengarkan langsung</p>
+          <h2>Pesan dari Pendiri SehatYUK</h2>
+          <p>Klik putar untuk mendengar cerita singkat kenapa SehatYUK didirikan dan komitmen kami pada kualitas.</p>
+          <div class="media-frame p-3 bg-white">
+            <audio controls>
+              <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+              Browser kamu tidak mendukung elemen audio.
+            </audio>
+          </div>
+          <p class="text-muted mt-2"><small>Durasi ±3 menit · Rekaman podcast internal SehatYUK</small></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIAL ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center container-narrow mb-5">
+        <p class="eyebrow">Kata mereka</p>
+        <h2>Dipercaya Ribuan Pelanggan</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="testi-card reveal">
+            <div class="stars">★★★★★</div>
+            <p class="mt-2">"Whey protein-nya enak dan tidak bikin kembung. Sudah repeat order 3 kali."</p>
+            <strong>— Dimas, Jakarta</strong>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testi-card reveal">
+            <div class="stars">★★★★★</div>
+            <p class="mt-2">"Vitamin C-nya jadi andalan keluarga di rumah, rasanya enak dan efeknya kerasa."</p>
+            <strong>— Rina, Surabaya</strong>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testi-card reveal">
+            <div class="stars">★★★★☆</div>
+            <p class="mt-2">"Pengiriman cepat, packaging rapi. Konsultasi gratisnya juga membantu banget."</p>
+            <strong>— Fajar, Bandung</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER (FORM) ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="container-narrow text-center">
+        <p class="eyebrow">Jangan ketinggalan promo</p>
+        <h2>Langganan Newsletter SehatYUK</h2>
+        <p>Dapatkan info promo, tips kesehatan, dan produk baru langsung ke email kamu.</p>
+        <form id="form-newsletter" class="d-flex flex-column flex-sm-row gap-2 justify-content-center mt-4" novalidate>
+          <label for="newsletter-email" class="visually-hidden">Alamat email</label>
+          <input type="email" id="newsletter-email" class="form-control form-sehat" style="max-width:320px" placeholder="nama@email.com" required>
+          <button type="submit" class="btn btn-sehat-accent">Berlangganan</button>
+        </form>
+        <div id="newsletter-msg" class="small mt-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h5>SehatYUK</h5>
+          <p class="small">Platform belanja suplemen kesehatan tepercaya — vitamin, whey protein, dan lainnya, langsung dari sumber resmi.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Navigasi</h5>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="produk.html">Produk</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Kategori</h5>
+          <ul class="list-unstyled small">
+            <li><a href="produk.html?kategori=Vitamin">Vitamin</a></li>
+            <li><a href="produk.html?kategori=Whey+Protein">Whey Protein</a></li>
+            <li><a href="produk.html?kategori=Mineral">Mineral</a></li>
+            <li><a href="produk.html?kategori=Herbal">Herbal</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5>Hubungi Kami</h5>
+          <ul class="list-unstyled small">
+            <li>📍 Jakarta, Indonesia</li>
+            <li>📞 0800-1-SEHAT</li>
+            <li>✉️ halo@sehatyuk.id</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        &copy; <span id="footer-year"></span> SehatYUK. Seluruh hak cipta dilindungi.
+      </div>
+    </div>
+  </footer>
+
+  <div id="mini-toast" role="status" aria-live="polite"></div>
+  <button id="back-to-top" aria-label="Kembali ke atas">↑</button>
+
+  <!-- Bootstrap JS bundle (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- SehatYUK modular scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/kontak.js"></script>
+  <script>
+    // Wire the static "Produk Favorit" add-to-cart buttons on the homepage
+    document.querySelectorAll(".btn-tambah-home").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        SehatCart.addItem({ id: btn.dataset.id, nama: btn.dataset.nama, harga: Number(btn.dataset.harga) });
+      });
+    });
+  </script>
+</body>
+</html>

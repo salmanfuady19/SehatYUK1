@@ -1,0 +1,286 @@
+/* =========================================================
+   SehatYUK — components.css
+   Reusable UI pieces: navbar, buttons, cards, spec chips,
+   capsule divider (signature element), tables, forms.
+   ========================================================= */
+
+/* ---------- Navbar ---------- */
+.navbar-sehat {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-2) 0;
+}
+.navbar-sehat .navbar-brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--primary-dark) !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.navbar-sehat .navbar-brand .pill-dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--accent);
+  display: inline-block;
+}
+.navbar-sehat .nav-link {
+  color: var(--ink) !important;
+  font-weight: 500;
+  margin: 0 4px;
+}
+.navbar-sehat .nav-link.active {
+  color: var(--primary) !important;
+  font-weight: 700;
+}
+#cart-count {
+  background: var(--accent);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 1px 7px;
+  margin-left: 4px;
+}
+
+/* ---------- Buttons ---------- */
+.btn-sehat-primary {
+  background: var(--primary);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.7rem 1.6rem;
+  border-radius: 999px;
+  transition: transform .15s ease, background .15s ease;
+}
+.btn-sehat-primary:hover { background: var(--primary-dark); color: #fff; transform: translateY(-2px); }
+
+.btn-sehat-accent {
+  background: var(--accent);
+  border: none;
+  color: var(--ink);
+  font-weight: 700;
+  padding: 0.7rem 1.6rem;
+  border-radius: 999px;
+  transition: transform .15s ease;
+}
+.btn-sehat-accent:hover { transform: translateY(-2px); color: var(--ink); }
+
+.btn-sehat-outline {
+  background: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  font-weight: 600;
+  padding: 0.6rem 1.4rem;
+  border-radius: 999px;
+}
+.btn-sehat-outline:hover { background: var(--primary); color: #fff; }
+
+/* ---------- Signature element: supplement "spec chip" ---------- */
+/* Mimics the look of a supplement-facts label — ties the visual
+   language directly to the product domain (dosage / nutrition facts). */
+.spec-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  background: var(--bg-alt);
+  border: 1px dashed var(--primary);
+  color: var(--primary-dark);
+  border-radius: var(--radius-sm);
+  padding: 3px 9px;
+  margin: 2px 4px 2px 0;
+}
+.spec-chip b { color: var(--primary); }
+
+/* ---------- Capsule divider (signature shape) ---------- */
+.capsule-divider {
+  height: 64px;
+  background: var(--primary-dark);
+  border-radius: 999px 999px 0 0 / 40px 40px 0 0;
+  margin-top: -40px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(160deg, var(--primary-dark) 0%, var(--primary) 100%);
+  color: #EAF6EF;
+  padding: var(--space-6) 0 calc(var(--space-6) + 20px);
+  position: relative;
+  overflow: hidden;
+}
+.hero h1 { color: #fff; }
+.hero p.lead { color: #CFEBDD; }
+.hero .badge-stat {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+}
+.hero .badge-stat .num {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--accent-lime);
+  font-weight: 700;
+}
+
+/* ---------- Product cards ---------- */
+.product-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  height: 100%;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.product-card:hover { transform: translateY(-6px); box-shadow: 0 18px 34px -16px rgba(14,61,45,.35); }
+.product-card img { width: 100%; aspect-ratio: 1/1; object-fit: cover; }
+.product-card .card-body { padding: var(--space-3); }
+.product-card .kategori-tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--primary);
+}
+.product-card .harga {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--primary-dark);
+}
+.product-card .harga-coret {
+  text-decoration: line-through;
+  color: #A9BCB4;
+  font-size: 0.85rem;
+  margin-left: 6px;
+}
+.badge-product {
+  position: absolute;
+  top: 10px; left: 10px;
+  background: var(--accent);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  z-index: 2;
+}
+.product-img-wrap { position: relative; }
+
+/* ---------- Icon feature cards ---------- */
+.feature-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  padding: var(--space-4);
+  height: 100%;
+}
+.feature-card .icon-wrap {
+  width: 52px; height: 52px;
+  border-radius: 14px;
+  background: var(--bg-alt);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem;
+  margin-bottom: var(--space-3);
+  color: var(--primary);
+}
+
+/* ---------- Tables ---------- */
+.table-sehat {
+  background: var(--surface);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.table-sehat thead {
+  background: var(--primary-dark);
+  color: #fff;
+  font-family: var(--font-display);
+}
+.table-sehat td, .table-sehat th { vertical-align: middle; padding: 0.85rem 1rem; }
+.table-sehat tbody tr:nth-child(odd) { background: var(--bg-alt); }
+
+/* ---------- Forms ---------- */
+.form-sehat label {
+  font-weight: 600;
+  color: var(--primary-dark);
+  font-size: 0.9rem;
+}
+.form-sehat .form-control,
+.form-sehat .form-select {
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.9rem;
+}
+.form-sehat .form-control:focus,
+.form-sehat .form-select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(31,138,95,0.15);
+}
+.invalid-feedback-sehat {
+  color: var(--danger);
+  font-size: 0.82rem;
+  display: none;
+  margin-top: 4px;
+}
+.was-validated-sehat .invalid-feedback-sehat.show { display: block; }
+.form-control.is-invalid-sehat { border-color: var(--danger); }
+
+/* ---------- Testimonial ---------- */
+.testi-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  height: 100%;
+}
+.testi-card .stars { color: var(--accent); letter-spacing: 2px; }
+
+/* ---------- Toast (mini cart notification) ---------- */
+#mini-toast {
+  position: fixed;
+  bottom: 24px; right: 24px;
+  background: var(--primary-dark);
+  color: #fff;
+  padding: 0.9rem 1.3rem;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-card);
+  transform: translateY(140%);
+  transition: transform .35s ease;
+  z-index: 1080;
+  font-size: 0.92rem;
+}
+#mini-toast.show { transform: translateY(0); }
+
+/* ---------- Media blocks (video/audio) ---------- */
+.media-frame {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--border);
+}
+audio { width: 100%; }
+
+/* ---------- Utility: back to top ---------- */
+#back-to-top {
+  position: fixed;
+  bottom: 24px; left: 24px;
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--ink);
+  border: none;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  box-shadow: var(--shadow-card);
+  z-index: 1080;
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk — SehatYUK</title>
+  <meta name="description" content="Jelajahi katalog vitamin, whey protein, dan suplemen kesehatan SehatYUK.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg navbar-sehat sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span class="pill-dot"></span>SehatYUK</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="produk.html">Produk</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="produk.html" aria-label="Keranjang belanja">🛒 Keranjang<span id="cart-count">0</span></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ PAGE HEADER ============ -->
+  <header class="section pb-4" style="background:var(--bg-alt)">
+    <div class="container">
+      <p class="eyebrow">Katalog Lengkap</p>
+      <h1 class="h2">Semua Produk SehatYUK</h1>
+      <p>Temukan vitamin, whey protein, mineral, dan suplemen herbal sesuai kebutuhanmu.</p>
+    </div>
+  </header>
+
+  <!-- ============ CONTROLS ============ -->
+  <section class="container mt-4">
+    <form class="row g-3 align-items-end form-sehat" role="search" onsubmit="return false">
+      <div class="col-md-4">
+        <label for="filter-search" class="form-label">Cari produk</label>
+        <input type="search" id="filter-search" class="form-control" placeholder="cth: vitamin C, whey...">
+      </div>
+      <div class="col-md-3">
+        <label for="filter-kategori" class="form-label">Kategori</label>
+        <select id="filter-kategori" class="form-select">
+          <option value="Semua">Semua Kategori</option>
+          <option value="Vitamin">Vitamin</option>
+          <option value="Whey Protein">Whey Protein</option>
+          <option value="Mineral">Mineral</option>
+          <option value="Herbal">Herbal</option>
+          <option value="Suplemen">Suplemen Lainnya</option>
+        </select>
+      </div>
+      <div class="col-md-3">
+        <label for="filter-sort" class="form-label">Urutkan</label>
+        <select id="filter-sort" class="form-select">
+          <option value="">Paling Relevan</option>
+          <option value="harga-asc">Harga: Rendah ke Tinggi</option>
+          <option value="harga-desc">Harga: Tinggi ke Rendah</option>
+          <option value="rating">Rating Tertinggi</option>
+        </select>
+      </div>
+      <div class="col-md-2">
+        <div class="btn-group w-100" role="group" aria-label="Tampilan produk">
+          <button type="button" class="btn btn-sehat-outline active" data-view-toggle="grid">Grid</button>
+          <button type="button" class="btn btn-sehat-outline" data-view-toggle="table">Tabel</button>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <!-- ============ GRID VIEW ============ -->
+  <section class="section" id="view-grid">
+    <div class="container">
+      <div class="row g-4" id="produk-grid">
+        <p class="text-center text-muted py-5">Memuat produk...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TABLE VIEW ============ -->
+  <section class="section d-none" id="view-table">
+    <div class="container">
+      <div class="table-responsive">
+        <table class="table table-sehat align-middle mb-0">
+          <thead>
+            <tr>
+              <th>Nama Produk</th>
+              <th>Kategori</th>
+              <th>Isi Kemasan</th>
+              <th>Takaran</th>
+              <th>Ulasan</th>
+              <th class="text-end">Harga</th>
+            </tr>
+          </thead>
+          <tbody id="produk-table-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h5>SehatYUK</h5>
+          <p class="small">Platform belanja suplemen kesehatan tepercaya.</p>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h5>Navigasi</h5>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="produk.html">Produk</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h5>Hubungi Kami</h5>
+          <ul class="list-unstyled small">
+            <li>📍 Jakarta, Indonesia</li>
+            <li>✉️ halo@sehatyuk.id</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">&copy; <span id="footer-year"></span> SehatYUK. Seluruh hak cipta dilindungi.</div>
+    </div>
+  </footer>
+
+  <div id="mini-toast" role="status" aria-live="polite"></div>
+  <button id="back-to-top" aria-label="Kembali ke atas">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/produk.js"></script>
+  <script>
+    // Pre-fill category filter if arriving from a footer link like produk.html?kategori=Vitamin
+    var qsKategori = new URLSearchParams(window.location.search).get("kategori");
+    if (qsKategori) {
+      document.addEventListener("DOMContentLoaded", function () {
+        var sel = document.getElementById("filter-kategori");
+        if (sel) { sel.value = qsKategori; sel.dispatchEvent(new Event("input")); }
+      });
+    }
+  </script>
+</body>
+</html>
